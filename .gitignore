@@ -1,0 +1,13 @@
+MSHIFY.ini
+MSHIFY_*log*.txt
+MSHIFY_trace.txt
+__pycache__/
+*.mshify.bak
+TFU360 Level Exporter*/
+LSWTSS*
+!lswtss_prepare.py
+swbf2_map_importer/
+frostbite/
+.venv/
+venv/
+*.py[cod]
